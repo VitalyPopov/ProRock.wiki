@@ -19,7 +19,7 @@ This wiki is the “map” of the project:
 - **ProRocket (Code Generator)** — schema → Delphi model workflow
 - **Samples** — small, runnable examples
 
-## Quick links (placeholders for now)
+## Quick links
 
 - [[Getting Started]]
 - [[Concepts]]
