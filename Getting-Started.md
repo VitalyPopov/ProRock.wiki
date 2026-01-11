@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks you through a minimal, end-to-end example:
 - load XML,
 - parse it into Delphi objects,
